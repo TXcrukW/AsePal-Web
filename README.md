@@ -75,26 +75,6 @@
 ## 🏗 项目架构设计
 
 本项目采用 **Feature-Based（功能模块化）架构设计**。
-src/
-├── app/ # 应用核心层
-│ ├── router/ # 路由系统
-│ ├── providers/ # 全局 Provider
-│ └── layouts/ # 页面布局
-│
-├── features/ # 功能模块层
-│ ├── chat/ # AI 对话模块
-│ ├── auth/ # 认证模块
-│ ├── complaint/ # 投诉模块
-│ └── landing/ # 首页模块
-│
-├── shared/ # 共享资源层
-│ ├── components/ # 公共组件
-│ ├── hooks/ # 公共 Hooks
-│ ├── utils/ # 工具函数
-│ ├── api/ # API 封装
-│ └── types/ # 类型定义
-│
-└── assets/ # 静态资源
 
 ### 🧠 架构设计原则
 
